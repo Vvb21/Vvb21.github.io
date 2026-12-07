@@ -91,5 +91,5 @@ Remember that you can also specify a section header for the posts below by confi
 
 [Технические навыки](/hardskills/)<br>
 [Личностные навыки](/softskills/)<br>
-[Образование](/education/)<br>
+[Образование](/education/) / [Дипломы](/certifications/)<br>
 [Опыт работы](/experience/)
