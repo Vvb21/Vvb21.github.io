@@ -3,6 +3,8 @@ title = "Analyst"
 weight =2 
 label = "EN"
 contentDir = "content/english"
+locale = 'en-US'
+Direction = "ltr"
 [en.params]
 description = "Data analyst"
 title = "Valery Babenko"
@@ -11,7 +13,8 @@ title = "Valery Babenko"
 title = "Аналитик"
 contentDir = "content/russian"
 weight =1 
-#Direction = "rtl"
+Direction = "ltr"
 label = "RU"
+locale = 'ru-RU'
 #[ru.params]
 #description = "أنا أعمل كمطورة ويب في شركة س"
