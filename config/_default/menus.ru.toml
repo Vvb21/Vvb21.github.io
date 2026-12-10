@@ -2,7 +2,7 @@
   name = "Главная"
   identifier = "home"
   weight = 100
-  url = "/"
+  url = "/ru/"
 
   [[main]]
   name = "Обо мне"
@@ -20,28 +20,28 @@
   name = "Технические навыки"
   weight = 210
   identifier = "hardskills"
-  url = "/hardskills/"
+  url = "/ru/hardskills/"
   parent = "about"  
 
   [[main]]
   name = "Образование"
   weight = 220
   identifier = "education"
-  url = "/education/"
+  url = "/ru/education/"
   parent = "about"  
 
   [[main]]
   name = "Опыт"
   weight = 230
   identifier = "experience"
-  url = "/experience/"
+  url = "/ru/experience/"
   parent = "about"  
 
   [[main]]
   name = "Личностные навыки"
   weight = 240
   identifier = "softskills"
-  url = "/softskills/"
+  url = "/ru/softskills/"
   parent = "about"  
 
   [[main]]
@@ -60,26 +60,26 @@
   name = "Дипломы"
   weight = 310
   identifier = "certifications"
-  url = "/certifications/"
+  url = "/ru/certifications/"
   parent = "accomplishments"
 
   [[main]]
   name = "Портфолио"
   weight = 400
   identifier = "portfolio"
-  url = "/portfolio/"
+  url = "/ru/portfolio/"
 
   [[main]]
   name = "Блог"
   weight = 500
   identifier = "posts"
-  url = "/post/"
+  url = "/ru/post/"
 
   [[main]]
   name = "Связь"
   weight = 600
   identifier = "contact"
-  url = "/contact/"
+  url = "/ru/contact/"
 
   #[[footer]]
   #name = "imprint"

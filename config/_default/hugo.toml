@@ -1,6 +1,8 @@
 baseURL = "https://vvb21.github.io"
 locale = "ru"
 DefaultContentLanguage = "ru"
+defaultContentLanguageInSubdir = true
+disableDefaultSiteRedirect = false
 title = "Аналитик данных"
 
 # theme as hugo module
@@ -12,7 +14,7 @@ summarylength = 10
 enableEmoji = true
 enableRobotsTXT = true
 
-
+timeZone = 'Europe/Moscow'
 
 # Syntax highlighting
 pygmentsUseClasses = true   

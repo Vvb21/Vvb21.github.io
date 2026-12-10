@@ -47,8 +47,8 @@
   identifier = "contact"
   url = "/en/contact/"
 
-  [[footer]]
-  name = "imprint"
-  weight = 1
-  identifier = "imprint"
-  url = "/en/imprint/"
+  #  [[footer]]
+  #name = "imprint"
+  #weight = 1
+  #identifier = "imprint"
+  #url = "/en/imprint/"
