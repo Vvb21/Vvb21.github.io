@@ -8,7 +8,7 @@
   name = "Posts"
   weight = 200
   identifier = "posts"
-  url = "/en/post/"
+  url = "/post/"
 
   [[main]]
   name = "Portfolio"
@@ -16,29 +16,29 @@
   identifier = "portfolio"
   url = "/en/portfolio/"
 
-  [[main]]
-  name = "About"
-  weight = 400
-  identifier = "about"
-  url = "/en/about/"
+  #[[main]]
+  #name = "About"
+  #weight = 400
+  #identifier = "about"
+  #url = "/en/about/"
 
   [[main]]
   name = "Accomplishments"
   weight = 500
   identifier = "accomplishments"
 
-  [[main]]
-  name = "Awards"
-  weight = 510
-  identifier = "awards"
-  url = "/en/awards/"
-  parent = "accomplishments"  
+  #[[main]]
+  #name = "Awards"
+  #weight = 510
+  #identifier = "awards"
+  #url = "/en/awards/"
+  #parent = "accomplishments"  
 
   [[main]]
   name = "Certifications"
   weight = 520
   identifier = "certifications"
-  url = "/en/certifications/"
+  url = "/certifications/"
   parent = "accomplishments"
 
   [[main]]
@@ -47,7 +47,7 @@
   identifier = "contact"
   url = "/en/contact/"
 
-  #  [[footer]]
+  #[[footer]]
   #name = "imprint"
   #weight = 1
   #identifier = "imprint"
