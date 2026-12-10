@@ -1,7 +1,7 @@
 baseURL = "https://vvb21.github.io"
 locale = "ru"
 DefaultContentLanguage = "ru"
-defaultContentLanguageInSubdir = true
+defaultContentLanguageInSubdir = false
 disableDefaultSiteRedirect = false
 title = "Аналитик данных"
 
