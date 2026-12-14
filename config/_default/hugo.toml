@@ -1,7 +1,8 @@
-baseURL = "https://vvb21.github.io"
+#baseURL = "https://vvb21.github.io"
+baseURL = "http://vbanalyst.ru"
 locale = "ru"
 DefaultContentLanguage = "ru"
-defaultContentLanguageInSubdir = false
+defaultContentLanguageInSubdir = true
 disableDefaultSiteRedirect = false
 title = "Аналитик данных"
 
