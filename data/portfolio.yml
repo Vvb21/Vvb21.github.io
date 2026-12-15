@@ -4,10 +4,13 @@ portfolioitems:
     description: 'Моя работа с Excel'
     portfolioitem:
       - name: Международная экологическая премия
-        image: '/images/portfolio/eco_db_001.jpg'
+        image: '/images/portfolio/eco_db_002.jpg'
         #link: https://gohugo.io/
-        #linktext: 'Visit project website'
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+        #linktext: 'Visit project ebsite'
+        description: '3 сезона я работал с данными международного проекта:
+          364 тыс. личных кабинетов участников,
+          281 тыс. заявок за 3 сезона участников из 95 стран,
+          13 номинаций.'
         tags:
           - Tag 1
           - Tag 2
@@ -18,9 +21,9 @@ portfolioitems:
           - Науменко Александра
           - Бабенко Валерий
       - name: Международная экологическая премия, продолжение
-        image: '/images/portfolio/eco_db_002.jpg'
+        image: '/images/portfolio/eco_db_001.jpg'
         #link: https://gohugo.io/
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+        description: 'Руководитель видел статусы по каждой номинации, стране и месяцу в дашборде без ручной работы; сводный отчёт с очисткой собирался за 2–6 часов вместо 1–2 дней. Строю такие же конвейеры для [сегмент клиента] на Power Query — с сопровождением по договору'
         status: 'Закончено'
         tags:
           - Tag 1
