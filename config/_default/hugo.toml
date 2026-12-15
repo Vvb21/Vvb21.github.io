@@ -2,7 +2,7 @@
 baseURL = "http://vbanalyst.ru"
 locale = "ru"
 DefaultContentLanguage = "ru"
-defaultContentLanguageInSubdir = true
+defaultContentLanguageInSubdir = false
 disableDefaultSiteRedirect = false
 title = "Аналитик данных"
 
