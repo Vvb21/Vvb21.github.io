@@ -4,58 +4,62 @@ portfolioitems:
     description: 'Моя работа с Excel'
     portfolioitem:
       - name: Международная экологическая премия
-        image: '/images/portfolio/eco_db_002.jpg'
         #link: https://gohugo.io/
         #linktext: 'Visit project ebsite'
-        description: '3 сезона я работал с данными международного проекта:
+        description: '3 последних сезона я работал с данными международного проекта - Международная экологическая премия:
           364 тыс. личных кабинетов участников,
-          281 тыс. заявок за 3 сезона участников из 95 стран,
+          281 тыс. заявок за 3 сезона, участники из 95 стран,
           13 номинаций.'
         tags:
-          - Tag 1
-          - Tag 2
-        status: 'Закончено'
+          - Excel
+          - Power Query
+          - VBA
+        status: 'Начало работы'
         start: '2023'
-        end: '2026'
+        #end: '2026'
         authors:
           - Науменко Александра
-          - Бабенко Валерий
-      - name: Международная экологическая премия, продолжение
+      - name: Международная экологическая премия
+        image: '/images/portfolio/eco_db_002.jpg'
+        #link: https://gohugo.io/
+        description: 'После очистки грязных выгрузок и сборки из разных файлов в один
+          руководитель получал сводные отчеты и видел статусы по каждой номинации, стране и месяцу в дашборде без ручной работы,
+          а ткаже сводные отчеты по модераторам.
+          Сводные отчёты с очисткой собирались за 2–4 часа вместо 1–2 дней ручной работы.
+          Строю такие же конвейеры на Power Query — с сопровождением по договору'
+        #authors:
+        #  - Науменко Александра
+        tags:
+          - Excel
+          - Power Query
+          - VBA
+      - name: Международная экологическая премия
         image: '/images/portfolio/eco_db_001.jpg'
         #link: https://gohugo.io/
-        description: 'Руководитель видел статусы по каждой номинации, стране и месяцу в дашборде без ручной работы; сводный отчёт с очисткой собирался за 2–6 часов вместо 1–2 дней. Строю такие же конвейеры для [сегмент клиента] на Power Query — с сопровождением по договору'
-        status: 'Закончено'
+        description: 'Еженедельно сводный отчёт экономит в среднем 8 часов рабочего времени: 2–4 часов вместо 1–2 рабочих дней.
+          За месяц это 24 рабочих часа или 4 рабочих дня. 
+          За сезон конвейер освобождал около 288 часов рабочего времени — 36 полных рабочих дней или 1,7 месяца работы специалиста.'
+        status: 'Конец проекта'
+        end: '2026'
         tags:
-          - Tag 1
-          - Tag 2
-      - name: Project 3
-        link: https://gohugo.io/
-        status: 'Finished'
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
-        tags:
-          - Tag 1
-          - Tag 2
+          - Excel
+          - Power Query
+          - VBA
   # portfolio category
-  - title: Research
-    description: 'All my research projects'
+  - title: Perl
+    description: 'Мой программы для обработки данных на Perl'
     portfolioitem:
-      - name: Project 1
-        image: '/images/portfolio/code.jpg'
-        description: 'This project does not have a link attribute'
+      - name: Отчет по модератерам
+        image: '/images/portfolio/perl_01.png'
+        description: 'Пример одной из нескольких небольших программ для очистки данных и подготовки отчета по модератерам для загрузки в Excel.
+          Выполняется с помощью регулярных выражений для обработки текстовых данных.
+          Обработку данных регулярными выражениями из 260 тыс. строк Excel может выполнять несколько минут (до 10 минут).
+          А Perl выполняет такую обработку за секунды.'
         tags:
-          - Tag 1
-          - Tag 2
-      - name: Project 2
-        image: '/images/portfolio/code.jpg'
-        link: https://gohugo.io/
-        description: 'You can click on [**this link**](#codingprojects) to scroll to my Coding Projects portfolio'
-        tags:
-          - Tag 1
-          - Tag 2
-      - name: Project 3
-        image: '/images/portfolio/code.jpg'
-        link: https://gohugo.io/
-        description: 'A description'
-        tags:
-          - Tag 1
-          - Tag 2
+          - Perl
+          - Регулярные выражения
+        status: 'Сделано'
+        #start: '2023'
+        end: '2026'
+        authors:
+          - Бабенко Валерий
